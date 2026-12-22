@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Создай Уют — натяжные потолки в Самаре</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preload" href="p1.jpg" as="image"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M3 4q0-1 2-1h3l2 5-2.5 2.5q2 4 6 6L16 14l5 2v3q0 2-2 2C11 21 3 13 3 4Z"/></symbol>
+<symbol id="logo" viewBox="0 0 48 44"><path d="M2 32V16L24 4l22 12v16M10 36V21l14-8 14 8v15M18 40V26l6-3.5 6 3.5v14" stroke-width="3.5"/></symbol>
+</defs></svg>
+<main>
+<section class="hero" id="home">
+<div class="scenes"><img class="active" src="p1.jpg" alt="Натяжной потолок с тёплой подсветкой и подвесными светильниками"></div>
+<header class="wrap"><a class="brand" href="#home"><svg><use href="#logo"/></svg>Создай Уют</a>
+<nav id="menu"><a href="#projects">Работы</a><a href="#calc">Расчёт</a><a href="#contacts">Контакты</a></nav>
+<a class="phone" href="#contacts" aria-label="Контакты +7 905 300-03-17"><svg><use href="#phone"/></svg><span>+7 (905) 300-03-17</span></a>
+<button id="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><i></i><i></i></button></header>
+<div class="wrap intro">
+<div class="label">Работаем с 2016 года</div>
+<h1>Натяжные потолки<br>в Самаре</h1>
+<p>Подберём полотно и освещение, сделаем бесплатный замер и установим потолок за 1–3 дня.</p>
+<div class="actions"><a class="btn" href="#calc">Рассчитать стоимость <svg><use href="#arrow"/></svg></a>
+<button class="border btn" data-contact>Бесплатный замер</button></div>
+</div>
+<div class="wrap controls"><button class="prev round" aria-label="Предыдущий проект"><svg><use href="#arrow"/></svg></button><button class="next round" aria-label="Следующий проект"><svg><use href="#arrow"/></svg></button>
+<div class="counter"><span>01</span><div><i></i></div>03</div>
+<div class="caption" aria-live="polite">Контурная подсветка</div></div>
+</section>
+<section class="wrap block" id="projects">
+<div class="label">Портфолио</div><div class="row"><h2>Наши работы</h2><div class="filters"><button class="selected">Все</button><button>Подсветка</button><button>Треки</button><button>Светильники</button></div></div>
+<div id="gallery"></div>
+</section>
+<section id="calc"><div class="wrap block split">
+<div><div class="label">Расчёт стоимости</div><h2>Сколько стоит <br>ваш потолок?</h2><p>Выберите фактуру полотна, укажите площадь комнаты и добавьте освещение. Сумма обновится сразу.</p><p>Точную стоимость мастер назовёт после бесплатного замера.</p></div>
+<form id="request">
+<label for="area">Площадь комнаты <output id="size" for="area">18 м²</output></label>
+<input id="area" type="range" min="2" max="120" value="18">
+<fieldset><legend>Фактура полотна</legend>
+<label><input type="radio" name="texture" value="Матовая" checked>Матовая</label><label><input type="radio" name="texture" value="Глянцевая">Глянцевая</label><label><input type="radio" name="texture" value="Сатиновая">Сатиновая</label></fieldset>
+<div class="line">Светильники <div class="step"><button type="button" aria-label="Убрать светильник">−</button><output id="lights">4</output><button type="button" aria-label="Добавить светильник">+</button></div></div>
+<label class="lamp" for="lamp">Установка люстры<input type="checkbox" id="lamp"></label>
+<div class="quote"><div>Предварительно <output id="total" aria-live="polite"></output></div>
+<div id="items"></div></div>
+<small>Демо-расчёт. Тарифы приведены для примера и требуют согласования с компанией.</small>
+<button class="btn">Записаться на замер <svg><use href="#arrow"/></svg></button>
+</form></div></section>
+</main>
+<footer id="contacts"><div class="wrap block"><div class="label">Контакты</div><h2>Запишитесь на бесплатный замер</h2>
+<div class="row"><div><span class="number">+7 (905) 300-03-17</span><p>Ежедневно с 9:00 до 21:00</p></div>
+<span>Самара, ул. Белорусская, 96</span></div><div class="bottom"><span>Создай Уют · Демо-версия</span><a href="#home">Наверх ↑</a></div></div></footer><dialog id="contact"><button class="close" aria-label="Закрыть">×</button><div class="label">Создай Уют</div><h2></h2><p></p><p>Демо-версия · Заявка не отправляется</p><button class="more" onclick="this.closest('dialog').close()">Понятно</button></dialog><dialog id="zoom" aria-label="Просмотр работ"><button class="close" aria-label="Закрыть">×</button><img alt=""><div><button class="round prev" aria-label="Назад"><svg><use href="#arrow"/></svg></button><span></span><button class="round next" aria-label="Вперёд"><svg><use href="#arrow"/></svg></button></div></dialog>
+</body></html>
+
